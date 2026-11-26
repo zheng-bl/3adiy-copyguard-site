@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>3ADIY CopyGuard Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #17231e;
+        --muted: #52625a;
+        --line: #d9e3dd;
+        --accent: #176b4b;
+        --paper: #ffffff;
+        --wash: #f3f7f4;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--wash);
+        color: var(--ink);
+        font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+      main {
+        width: min(780px, calc(100% - 32px));
+        margin: 40px auto;
+        padding: clamp(24px, 5vw, 56px);
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+      }
+      h1, h2 { line-height: 1.2; letter-spacing: 0; }
+      h1 { margin: 0 0 8px; font-size: clamp(32px, 7vw, 48px); }
+      h2 { margin: 34px 0 8px; font-size: 22px; }
+      p, li { color: var(--muted); }
+      .updated { margin: 0 0 28px; font-size: 14px; }
+      .lede { color: var(--ink); font-size: 18px; }
+      a { color: var(--accent); }
+      .notice {
+        margin: 24px 0;
+        padding: 16px 18px;
+        background: var(--wash);
+        border-left: 4px solid var(--accent);
+      }
+      footer {
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="updated">3ADIY CopyGuard | Last updated: 2026-11-26</p>
+      <p class="lede">
+        3ADIY CopyGuard adds visible usage notes to document images and can keep
+        reusable document pages and export records in encrypted local storage.
+      </p>
+
+      <h2>Data processing</h2>
+      <p>
+        Document images selected by the user are processed locally in the extension
+        page using the browser's canvas APIs. The extension does not upload document
+        images to 3ADIY or any third-party service and does not require an account.
+      </p>
+
+      <h2>Local storage</h2>
+      <p>
+        The optional Local vault stores document pages in IndexedDB in the user's
+        browser. Vault contents are encrypted with AES-256-GCM using a passphrase
+        chosen by the user. The passphrase, encryption key, and decrypted document
+        contents are not sent to a server.
+      </p>
+      <p>
+        Export history is also stored locally. Clearing browser storage can
+        permanently remove the Local vault and Export history. The passphrase cannot
+        be recovered.
+      </p>
+
+      <h2>Extension permissions</h2>
+      <p>
+        The extension requests no Chrome extension permissions and no host
+        permissions. It does not read webpages, browsing history, cookies, clipboard
+        contents, or data from other sites.
+      </p>
+
+      <h2>Downloads</h2>
+      <p>
+        When the user exports a watermarked image, the browser generates and
+        downloads a file. The extension does not receive download history.
+      </p>
+
+      <h2>Optional support</h2>
+      <p>
+        The extension contains an optional link to
+        <a href="https://zhengbl.itch.io/copyguard-support">the itch.io support page</a>.
+        The link opens only after the user clicks it. Payment and payout are handled
+        by itch.io. The extension does not collect or store payment-card numbers,
+        PayPal credentials, or billing addresses.
+      </p>
+
+      <h2>Analytics and remote code</h2>
+      <p>
+        The extension contains no analytics, advertising, tracking pixels, remote
+        scripts, or remotely hosted executable code.
+      </p>
+
+      <h2>Sensitive documents</h2>
+      <div class="notice">
+        Use synthetic samples when testing or requesting support. Do not send real
+        identity documents in support messages.
+      </div>
+
+      <h2>Contact</h2>
+      <p>
+        Support requests can be submitted through the public
+        <a href="https://zhengbl.itch.io/3adiy-copyguard">3ADIY CopyGuard project page</a>.
+      </p>
+
+      <footer>
+        3ADIY / CopyGuard | Local document watermarking and encrypted browser storage
+      </footer>
+    </main>
+  </body>
+</html>
